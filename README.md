@@ -5,6 +5,7 @@ Custom themed app icon overlays for Omarchy's built-in **Papercraft** and **Arca
 ## Included Icons
 - **Gemini** (`gemini.svg.tpl`) — Papercraft & Arcade
 - **Google Drive** (`google-drive.svg.tpl`) — Papercraft & Arcade
+- **Omayt** (`omayt.svg.tpl`) — Papercraft & Arcade
 - **Reddit** (`reddit.svg.tpl`) — Papercraft & Arcade
 - **Yazi** (`yazi.svg.tpl`) — Papercraft & Arcade
 
