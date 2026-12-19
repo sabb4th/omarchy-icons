@@ -7,6 +7,7 @@ Custom themed app icon overlays for Omarchy's built-in **Papercraft** and **Arca
 - **Google Drive** (`google-drive.svg.tpl`) — Papercraft & Arcade
 - **Helium Browser** (`helium-browser.svg.tpl`) — Papercraft & Arcade
 - **iLoader** (`iloader.svg.tpl`) — Papercraft & Arcade
+- **KOReader** (`rocks.koreader.KOReader.svg.tpl`) — Papercraft & Arcade
 - **Omayt** (`omayt.svg.tpl`) — Papercraft & Arcade
 - **Reddit** (`reddit.svg.tpl`) — Papercraft & Arcade
 - **Yazi** (`yazi.svg.tpl`) — Papercraft & Arcade
