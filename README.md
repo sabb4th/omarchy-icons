@@ -10,24 +10,20 @@ Community-built themed app icon overlays for Omarchy's built-in **Papercraft** a
 
 Help fill in the missing icons for the apps you use every day. Point your AI agent at the existing templates in this repo, generate matching icons for your favorite apps, and share them with the community.
 
-<!-- Add a screenshot of your dock or launcher when ready.
-![Papercraft and Arcade preview](assets/preview.png)
--->
-
 ## Icon Catalog
 
-| App | Template File | `Icon=` Key | Papercraft | Arcade |
-| --- | --- | --- | :---: | :---: |
-| Gemini | `gemini.svg.tpl` | `gemini` | ✅ | ✅ |
-| Google Drive | `google-drive.svg.tpl` | `google-drive` | ✅ | ✅ |
-| Helium Browser | `helium-browser.svg.tpl` | `helium-browser` | ✅ | ✅ |
-| iLoader | `iloader.svg.tpl` | `iloader` | ✅ | ✅ |
-| KOReader | `rocks.koreader.KOReader.svg.tpl` | `rocks.koreader.KOReader` | ✅ | ✅ |
-| Omayt | `omayt.svg.tpl` | `omayt` | ✅ | ✅ |
-| Reddit | `reddit.svg.tpl` | `reddit` | ✅ | ✅ |
-| Yazi | `yazi.svg.tpl` | `yazi` | ✅ | ✅ |
+Both packs are shown in the **Tokyo Night** theme.
 
-> Want thumbnails in the catalog? GitHub can't display raw `.svg.tpl` files as images because they contain theme color placeholders. Replace each checkmark with a rendered preview such as `![Gemini](previews/papercraft/gemini.png)`.
+| App | Papercraft | Arcade | Template File | `Icon=` Key |
+| --- | :---: | :---: | --- | --- |
+| Gemini | <img src="papercraft/previews/gemini.png" width="64" alt="Gemini (Papercraft)"> | <img src="arcade/previews/gemini.png" width="64" alt="Gemini (Arcade)"> | `gemini.svg.tpl` | `gemini` |
+| Google Drive | <img src="papercraft/previews/google-drive.png" width="64" alt="Google Drive (Papercraft)"> | <img src="arcade/previews/google-drive.png" width="64" alt="Google Drive (Arcade)"> | `google-drive.svg.tpl` | `google-drive` |
+| Helium Browser | <img src="papercraft/previews/helium-browser.png" width="64" alt="Helium Browser (Papercraft)"> | <img src="arcade/previews/helium-browser.png" width="64" alt="Helium Browser (Arcade)"> | `helium-browser.svg.tpl` | `helium-browser` |
+| iLoader | <img src="papercraft/previews/iloader.png" width="64" alt="iLoader (Papercraft)"> | <img src="arcade/previews/iloader.png" width="64" alt="iLoader (Arcade)"> | `iloader.svg.tpl` | `iloader` |
+| KOReader | <img src="papercraft/previews/rocks.koreader.KOReader.png" width="64" alt="KOReader (Papercraft)"> | <img src="arcade/previews/rocks.koreader.KOReader.png" width="64" alt="KOReader (Arcade)"> | `rocks.koreader.KOReader.svg.tpl` | `rocks.koreader.KOReader` |
+| Omayt | <img src="papercraft/previews/omayt.png" width="64" alt="Omayt (Papercraft)"> | <img src="arcade/previews/omayt.png" width="64" alt="Omayt (Arcade)"> | `omayt.svg.tpl` | `omayt` |
+| Reddit | <img src="papercraft/previews/reddit.png" width="64" alt="Reddit (Papercraft)"> | <img src="arcade/previews/reddit.png" width="64" alt="Reddit (Arcade)"> | `reddit.svg.tpl` | `reddit` |
+| Yazi | <img src="papercraft/previews/yazi.png" width="64" alt="Yazi (Papercraft)"> | <img src="arcade/previews/yazi.png" width="64" alt="Yazi (Arcade)"> | `yazi.svg.tpl` | `yazi` |
 
 ## Install & Update
 
@@ -105,7 +101,7 @@ After editing a `.desktop` file or adding templates, run `omarchy-theme-set-icon
 
 A ideia é cobrir aos poucos os ícones que faltam nos apps que a gente usa no dia a dia. Mostre ao seu agente de IA os templates que já estão no repositório, gere os ícones dos seus apps favoritos nos dois estilos e compartilhe com a comunidade.
 
-Veja a lista completa de ícones na tabela [Icon Catalog](#icon-catalog).
+O [catálogo de ícones](#icon-catalog) mostra os dois packs lado a lado com as cores do tema **Tokyo Night**.
 
 ### Instalar e Atualizar
 
